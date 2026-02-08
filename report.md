@@ -1,0 +1,1 @@
+This lab helped me learn how to use Git for version control and deploy a website using GitHub Pages. I created a semantic HTML portfolio page and practiced branching, committing, and merging. This was my first experience working with Git and GitHub in a project setup.
